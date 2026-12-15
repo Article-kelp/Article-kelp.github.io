@@ -220,8 +220,8 @@ inject:
 # ==============================================================================
 site_verification:
   # Bing（Edge 默认搜索）站长验证：https://www.bing.com/webmasters/
-  # - name: msvalidate.01
-  #   content: 这里填入必应给你的验证码
+   - name: msvalidate.01
+     content: 67FD12A3ECA78FE092AD50AACE5AA081
   # Google 站长验证：https://search.google.com/search-console
   # - name: google-site-verification
   #   content: 这里填入谷歌给你的验证码
