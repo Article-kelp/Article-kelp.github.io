@@ -1,0 +1,125 @@
+# Hexo Configuration
+# 文档: https://hexo.io/zh-cn/docs/configuration.html
+
+# 站点基本信息（对 Edge / Bing SEO 很重要）
+title: Article_kelp's Blog
+# subtitle: 
+# description: 
+keywords:
+  - CTF
+  - Writeup
+  - WP
+  - 网络安全
+  - Web安全
+  - Pwn
+  - Reverse
+  - Crypto
+  - Misc
+  - Article_kelp
+author: Article_kelp
+language: zh-CN
+timezone: Asia/Shanghai
+
+# 网址设置（与 GitHub Pages 仓库 Article-kelp.github.io 保持一致）
+url: https://article-kelp.github.io
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: false
+
+# 目录设置
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+  - robots.txt
+  - '**/*.assets/**'
+
+# 暂时关闭某些页面的生成与访问（保留本地源码不删除；以后想恢复时把下面对应行注释掉即可）
+ignore:
+  - '**/source/about/**'
+  - '**/source/about'
+
+# 写作与图片资源设置
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+# 关闭 Hexo 默认无后缀同名文件夹，改由 scripts/assets-folder.js 自动支持 <文件名>.assets/（适配 Typora 等编辑器）
+post_asset_folder: false
+relative_link: false
+future: true
+
+# Markdown 渲染器设置（配合 post_asset_folder 自动处理相对路径图片）
+marked:
+  gfm: true
+  pedantic: false
+  breaks: true
+  smartLists: true
+  smartypants: false
+  modifyAnchors: 0
+  autolink: true
+  mangle: true
+  prependRoot: true
+  postAsset: true
+
+# 代码高亮（Butterfly 推荐配置）
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+# 首页与分页
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+default_category: uncategorized
+category_map:
+tag_map:
+
+meta_generator: true
+
+# 日期格式
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: 'mtime'
+
+per_page: 10
+pagination_dir: page
+
+# 主题
+theme: butterfly
+
+# 站点地图插件（给 Bing / Google 站长工具提交用）
+sitemap:
+  path:
+    - sitemap.xml
+  rel: false
+  tags: true
+  categories: true
+
+# 站内本地搜索插件（配合 Butterfly local_search 使用）
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html

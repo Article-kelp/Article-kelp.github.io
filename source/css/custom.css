@@ -1,0 +1,61 @@
+/* ==========================================================================
+   全屏固定壁纸 + 仅正文/文章卡片保留纯色背景（其余区域镂空透出 /img/bg.jpg）
+   ========================================================================== */
+
+:root {
+  --global-bg: transparent;
+  /* 纯白色文章卡片背景；以后如果想稍微半透明可改为 rgba(255, 255, 255, 0.92) */
+  --card-bg: #ffffff;
+}
+
+[data-theme="dark"] {
+  --global-bg: transparent;
+  --card-bg: #121212;
+}
+
+/* 顶部横幅与底部页脚完全透明，与整站固定壁纸 #web_bg 无缝融为一体 */
+#page-header,
+#footer {
+  background: transparent !important;
+}
+
+#page-header::before,
+#footer::before {
+  background-color: transparent !important;
+}
+
+/* 保证透明背景上的标题、导航栏与页脚文字清晰可读 */
+#page-header #site-title,
+#page-header #site-subtitle,
+#page-header #page-site-info #site-title,
+#page-header:not(.nav-fixed) #nav a,
+#page-header:not(.nav-fixed) #nav span,
+#footer,
+#footer a {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+
+/* 向下滚动后顶部悬浮导航栏：半透明磨砂玻璃效果 */
+#page-header.nav-fixed #nav {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+[data-theme="dark"] #page-header.nav-fixed #nav {
+  background: rgba(18, 18, 18, 0.78);
+}
+
+/* 加强卡片在壁纸上的层次感与圆角 */
+#recent-posts > .recent-post-items > .recent-post-item,
+.layout > div:first-child:not(.recent-posts) {
+  background: var(--card-bg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 如果觉得归档/分类/友链等内页顶部留白太高，可取消下面注释并调整高度 */
+/*
+#page-header.not-home-page {
+  height: 260px;
+}
+*/

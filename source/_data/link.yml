@@ -1,0 +1,29 @@
+# 友情链接数据文件
+# 格式说明：
+#   class_name: 分组标题（可按需要增加多个分组，如「友链」「常用工具」「CTF 平台」）
+#   class_desc: 分组简介（留空则不显示）
+#   link_list:  具体的链接卡片列表
+#     - name:   站点名称
+#       link:   站点网址
+#       avatar: 头像图片地址（可填外链，或把图片放到 source/img/ 后填 /img/xxx.png）
+#       descr:  一句话简介
+
+- class_name: 友链
+  class_desc: 
+  link_list:
+    - name: Article_kelp
+      link: https://www.cnblogs.com/Article-kelp
+      avatar: /img/avatar.jpg
+      descr: 存放以前发的旧文章
+    - name: AllKeyboardCx
+      link: https://allkeyboardcx.github.io/
+      avatar: https://allkeyboardcx.github.io/assets/avatar.webp
+      descr: 
+#    - name: Hexo 中文文档
+#      link: https://hexo.io/zh-cn/docs/
+#      avatar: https://github.com/hexojs.png
+#      descr: Hexo 静态博客框架官方使用指南
+#    - name: CTF Wiki
+#      link: https://ctf-wiki.org/
+#      avatar: https://github.com/ctf-wiki.png
+#      descr: 系统化的 CTF 竞赛知识库与题型入门
